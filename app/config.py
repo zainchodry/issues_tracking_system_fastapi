@@ -9,7 +9,22 @@ class Settings(BaseSettings):
     SECRET_KEY:str
     ALGORITHM:str
     PROJECT_NAME:str = "Issue Tracking System FastApi"
+    ACCESS_TOKEN_EXPIRE_MINUTES: int = 30
 
+    REFRESH_TOKEN_EXPIRE_DAYS: int = 7
+
+    DATABASE_URL: str
+
+    SMTP_HOST: str
+
+    SMTP_PORT: int
+
+    SMTP_USERNAME: str
+
+    SMTP_PASSWORD: str
+
+    SMTP_FROM_EMAIL: str
+    
     class Config:
         env_file = ENV_FILE
         env_file_encoding = 'utf-8'
